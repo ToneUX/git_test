@@ -1,1 +1,3 @@
 This is a text document for my Project Odin studies.
+This is a change to test out git.
+I did one more change in Cursor.
